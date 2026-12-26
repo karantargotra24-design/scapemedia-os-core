@@ -1,0 +1,14 @@
+{
+  "name": "scapemedia-os-core",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Public developer edition of ScapeMedia OS CRM and marketing primitives",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test core.test.ts",
+    "demo": "node demo.ts"
+  }
+}
